@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap');
+
+/* font-family: "IBM Plex Mono", monospace; */
+/* font-family: "Merriweather", serif; */
+
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    justify-items: center;
+    align-content: center;
+    background-image: url(../img/img1.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.login-container {
+    background-color: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(10px);
+    width: 585px;
+    height: 660px;
+    border-radius: 10px;
+    justify-items: center;
+    align-content: center;
+}
+
+.login-titulo {
+    font-family: "Merriweather", serif;
+    margin: 0;
+    padding: 0;
+    font-size: 64px;
+    color: #EDE6D6;
+}
+
+.input-container {
+    width: 431px;
+    gap: 30px;
+    margin: 70px 0 30px 0;
+    display: grid;
+}
+
+.input-container input {
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: bold;
+    max-width: 431px;
+    height: 74px;
+    padding: 0;
+    padding-left: 15px;
+    border: 6px solid #7C4A33;
+    border-radius: 5px;
+}
+
+.input-container input::placeholder {
+    color: #A3B18A;
+    opacity: 1;
+}
+
+.link-botao {
+    width: 431px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.link-botao a {
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 600;
+    color: #EDE6D6;
+    text-decoration: none;
+}
+
+.link-botao a:hover {
+    color: #A3B18A;
+    transition: .2s;
+}
+
+.link-botao a:active {
+    color: #2E382E;
+}
+
+.link-botao button {
+    width: 200px;
+    height: 60px;
+    border-radius: 5px;
+    font-size: 16px;
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 600;
+    background-color: #E4C580;
+    border: none;
+    cursor: pointer;
+    color: #2E382E;
+}
+
+.link-botao button:hover {
+    background-color: #A3B18A;
+    color: #2E382E;
+    transition: .2s;
+}
+
+.link-botao button:active {
+    background-color: #2E382E;
+    color: #EDE6D6;
+}
